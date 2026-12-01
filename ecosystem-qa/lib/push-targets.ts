@@ -1,4 +1,4 @@
-// A fine-grained token belongs to one owner, so each org the filer may push to has its own secret.
+// A GitHub App installation token belongs to one owner, so each org the filer may push to has its own token.
 const PUSH_TOKEN_ENV = {
   storybookjs: 'ECOSYSTEM_QA_PUSH_TOKEN',
   'storybook-tmp': 'ECOSYSTEM_QA_PUSH_TOKEN_STORYBOOK_TMP',
